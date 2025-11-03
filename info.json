@@ -1,0 +1,10 @@
+{
+    "name": "disable-entity-cursor",
+    "version": "1.0.0",
+    "title": "Disable Entity Cursor",
+    "author": "MRX8024",
+    "factorio_version": "2.0",
+    "description": "Allows to make active/inactive all entities that support this within the selected area using cursor tool.",
+    "dependencies": ["base >= 2.0.0"]
+  }
+  
