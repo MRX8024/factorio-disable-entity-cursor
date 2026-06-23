@@ -36,12 +36,12 @@ local function toggle_entities_state(event, active_state)
     local stats = {}
     for _, e in pairs(event.entities) do
         if e.valid 
-             and e.active ~= nil
+             and e.disabled_by_script ~= nil
              and e.type ~= "character" 
-             and e.active ~= active_state then
-            local previous_state = e.active
-            e.active = active_state
-            if e.active ~= previous_state then
+             and e.disabled_by_script == active_state then
+            local previous_state = e.disabled_by_script
+            e.disabled_by_script = not active_state
+            if e.disabled_by_script ~= previous_state then
                 stats[e.name] = (stats[e.name] or 0) + 1
             end
         end
